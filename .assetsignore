@@ -1,0 +1,8 @@
+.assetsignore
+.wrangler/
+node_modules/
+data/
+migrations/
+worker.mjs
+server.mjs
+wrangler.toml

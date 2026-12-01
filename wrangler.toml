@@ -1,0 +1,12 @@
+name = "talo-studio"
+main = "worker.mjs"
+compatibility_date = "2026-11-30"
+
+[assets]
+directory = "."
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "talo-likes"
+database_id = "4813ebf7-b66e-412a-bfb7-bbc425d3de52"
