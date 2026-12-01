@@ -1,4 +1,4 @@
-// Pulse envelope and easing adapted from React Bits PulseHeart.
+
 const OUT=.4;
 const back=(k,c)=>{const u=k-1;return 1+(c+1)*u**3+c*u**2};
 const swellOf=(t,c)=>t<=0?0:t<OUT?1-(1-t/OUT)**3:1-back((t-OUT)/(1-OUT),c);
